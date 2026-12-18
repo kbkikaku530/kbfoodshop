@@ -50,7 +50,7 @@
       .hero .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
       .hero .badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;
         border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:700;backdrop-filter:blur(3px)}
-      @media (max-width:640px){ .hero img{height:280px} }
+      @media (max-width:640px){ .hero img{height:280px} .price-row{flex-direction:column;align-items:flex-start;gap:0} .price-row small{font-size:.72rem} }
 
       /* カテゴリ絞り込み */
       .filterbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
@@ -95,8 +95,9 @@
       .card h3{margin:0;font-size:1.02rem;line-height:1.45;font-weight:900}
       .card .unit{color:var(--ink2);font-size:.86rem;font-weight:700}
       .card .desc{color:var(--ink2);font-size:.84rem;margin:0}
-      .price-row{margin-top:auto;padding-top:8px;display:flex;align-items:baseline;gap:6px}
-      .price{font-size:1.45rem;font-weight:900;color:var(--aka);letter-spacing:.01em}
+      .price-row{margin-top:auto;padding-top:8px;display:flex;align-items:baseline;gap:6px;flex-wrap:nowrap}
+    .price-row small{white-space:nowrap}
+      .price{font-size:1.45rem;font-weight:900;color:var(--aka);letter-spacing:.01em;white-space:nowrap}
       .price small{font-size:.8rem;color:var(--ink2);font-weight:700}
       .buy{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;
         background:var(--aka);color:#fff;text-decoration:none;font-weight:900;font-size:1rem;
