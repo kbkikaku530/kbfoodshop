@@ -161,42 +161,7 @@
       </div>
     </div>
 
-    <style>
-          .ship-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.95rem}
-          .ship-table th,.ship-table td{padding:.55em .7em;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-          .ship-table th:first-child,.ship-table td:first-child{text-align:left;white-space:normal}
-          .ship-table thead th{background:var(--aka);color:#fff;text-align:right}
-          .ship-table thead th:first-child{text-align:left}
-          .ship-table td.price{font-weight:700;color:var(--aka)}
-          .ship-note{color:var(--ink2);font-size:.88rem;line-height:1.7}
-          @media (max-width:640px){.ship-table{font-size:.85rem}.ship-table th,.ship-table td{padding:.45em .5em}.ship-table th:first-child,.ship-table td:first-child{white-space:nowrap}.ship-table th:nth-child(5),.ship-table td:nth-child(5){display:none}}
-        </style>
-        <section class="wrap info" aria-labelledby="shipping">
-          <h2 id="shipping">送料について</h2>
-          <p>ヤマト運輸・クール宅急便（冷蔵・冷凍）の税込料金です。静岡県からの発送です。</p>
-          <div style="overflow-x:auto">
-          <table class="ship-table">
-            <thead>
-              <tr><th>お届け地域</th><th>5kgまで<br>（80サイズ）</th><th>10kgまで<br>（100サイズ）</th><th>15kgまで<br>（120サイズ）</th><th>お届け目安</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>北海道</td><td class="price">2,230円</td><td class="price">2,640円</td><td class="price">3,235円</td><td>翌々日</td></tr>
-              <tr><td>北東北</td><td class="price">1,810円</td><td class="price">2,230円</td><td class="price">2,825円</td><td>翌々日</td></tr>
-              <tr><td>南東北</td><td class="price">1,680円</td><td class="price">2,090円</td><td class="price">2,685円</td><td>翌日</td></tr>
-              <tr><td>関東</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
-              <tr><td>信越</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
-              <tr><td>北陸</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
-              <tr><td>中部</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
-              <tr><td>関西</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
-              <tr><td>中国</td><td class="price">1,680円</td><td class="price">2,090円</td><td class="price">2,685円</td><td>翌日</td></tr>
-              <tr><td>四国</td><td class="price">1,680円</td><td class="price">2,090円</td><td class="price">2,685円</td><td>翌日</td></tr>
-              <tr><td>九州</td><td class="price">1,810円</td><td class="price">2,230円</td><td class="price">2,825円</td><td>翌々日</td></tr>
-              <tr><td>沖縄</td><td class="price">2,400円</td><td class="price">3,150円</td><td class="price">4,075円</td><td>翌々日〜</td></tr>
-            </tbody>
-          </table>
-          </div>
-          <p class="ship-note">※クール宅急便は120サイズ（15kgまで）の取り扱いです。※料金には宅急便運賃とクール便オプション料金を含みます。※離島は別途料金がかかる場合があります。※送料は商品代金とは別に、ご注文確認時にご案内します。<br>※地域の内訳：北東北＝青森・秋田・岩手／南東北＝宮城・山形・福島／関東＝東京・神奈川・千葉・埼玉・茨城・栃木・群馬・山梨／信越＝新潟・長野／北陸＝富山・石川・福井／中部＝静岡・愛知・岐阜・三重／関西＝滋賀・京都・大阪・兵庫・奈良・和歌山／中国＝鳥取・島根・岡山・広島・山口／四国＝徳島・香川・愛媛・高知／九州＝福岡・佐賀・長崎・大分・熊本・宮崎・鹿児島</p>
-        </section>
+    
 
     <main class="wrap shelf">
       <div class="grid" id="grid">
@@ -418,6 +383,43 @@
     </section>
 
     
+
+    <style>
+              .ship-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.95rem}
+              .ship-table th,.ship-table td{padding:.55em .7em;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+              .ship-table th:first-child,.ship-table td:first-child{text-align:left;white-space:normal}
+              .ship-table thead th{background:var(--aka);color:#fff;text-align:right}
+              .ship-table thead th:first-child{text-align:left}
+              .ship-table td.price{font-weight:700;color:var(--aka)}
+              .ship-note{color:var(--ink2);font-size:.88rem;line-height:1.7}
+              @media (max-width:640px){.ship-table{font-size:.85rem}.ship-table th,.ship-table td{padding:.45em .5em}.ship-table th:first-child,.ship-table td:first-child{white-space:nowrap}.ship-table th:nth-child(5),.ship-table td:nth-child(5){display:none}}
+            </style>
+            <section class="wrap info" aria-labelledby="shipping">
+              <h2 id="shipping">送料について</h2>
+              <p>ヤマト運輸・クール宅急便（冷蔵・冷凍）の税込料金です。静岡県からの発送です。</p>
+              <div style="overflow-x:auto">
+              <table class="ship-table">
+                <thead>
+                  <tr><th>お届け地域</th><th>5kgまで<br>（80サイズ）</th><th>10kgまで<br>（100サイズ）</th><th>15kgまで<br>（120サイズ）</th><th>お届け目安</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>北海道</td><td class="price">2,230円</td><td class="price">2,640円</td><td class="price">3,235円</td><td>翌々日</td></tr>
+                  <tr><td>北東北</td><td class="price">1,810円</td><td class="price">2,230円</td><td class="price">2,825円</td><td>翌々日</td></tr>
+                  <tr><td>南東北</td><td class="price">1,680円</td><td class="price">2,090円</td><td class="price">2,685円</td><td>翌日</td></tr>
+                  <tr><td>関東</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
+                  <tr><td>信越</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
+                  <tr><td>北陸</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
+                  <tr><td>中部</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
+                  <tr><td>関西</td><td class="price">1,560円</td><td class="price">1,970円</td><td class="price">2,565円</td><td>翌日</td></tr>
+                  <tr><td>中国</td><td class="price">1,680円</td><td class="price">2,090円</td><td class="price">2,685円</td><td>翌日</td></tr>
+                  <tr><td>四国</td><td class="price">1,680円</td><td class="price">2,090円</td><td class="price">2,685円</td><td>翌日</td></tr>
+                  <tr><td>九州</td><td class="price">1,810円</td><td class="price">2,230円</td><td class="price">2,825円</td><td>翌々日</td></tr>
+                  <tr><td>沖縄</td><td class="price">2,400円</td><td class="price">3,150円</td><td class="price">4,075円</td><td>翌々日〜</td></tr>
+                </tbody>
+              </table>
+              </div>
+              <p class="ship-note">※クール宅急便は120サイズ（15kgまで）の取り扱いです。※料金には宅急便運賃とクール便オプション料金を含みます。※離島は別途料金がかかる場合があります。※送料は商品代金とは別に、ご注文確認時にご案内します。<br>※地域の内訳：北東北＝青森・秋田・岩手／南東北＝宮城・山形・福島／関東＝東京・神奈川・千葉・埼玉・茨城・栃木・群馬・山梨／信越＝新潟・長野／北陸＝富山・石川・福井／中部＝静岡・愛知・岐阜・三重／関西＝滋賀・京都・大阪・兵庫・奈良・和歌山／中国＝鳥取・島根・岡山・広島・山口／四国＝徳島・香川・愛媛・高知／九州＝福岡・佐賀・長崎・大分・熊本・宮崎・鹿児島</p>
+            </section>
 
     <section class="wrap legal" id="legal" aria-labelledby="legal-h">
       <h2 id="legal-h">特定商取引法に基づく表記</h2>
